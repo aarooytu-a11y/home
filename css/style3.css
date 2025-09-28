@@ -1,0 +1,33 @@
+/* ============================
+   صفحة عن المتجر (store.html)
+   ============================ */
+
+/* ✅ تحسين نصوص التعريف */
+.store-text {
+  font-size: 1.1rem;
+  color: #444;
+}
+
+/* ✅ مميزات المتجر */
+.bg-light h5 {
+  font-weight: bold;
+  margin-top: 10px;
+}
+.bg-light p {
+  font-size: 0.95rem;
+  color: #555;
+}
+.bg-light i {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+.bg-light i:hover {
+  transform: scale(1.2);
+  color: #ffc107;
+}
+
+/* ✅ الخريطة */
+.map-container {
+  border-radius: 12px;
+  overflow: hidden;
+  height: 400px;
+}

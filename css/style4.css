@@ -1,0 +1,133 @@
+/* ================== عام ================== */
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+/* ================== Navbar ================== */
+.navbar {
+    padding: 1rem 0;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+.nav-link.active {
+    color: #ffc107 !important;
+}
+
+/* ================== Hero Section ================== */
+.hero {
+    background: url('https://i.ibb.co/ZM2Wffp/yemen-agate.jpg') no-repeat center center/cover;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    background-color: rgba(0,0,0,0.5);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+/* ================== Cards ================== */
+.card {
+    border-radius: 12px;
+}
+
+.card .card-body h3, .card .card-body h5 {
+    margin-bottom: 15px;
+}
+
+.card .card-body i {
+    margin-bottom: 10px;
+}
+
+/* ================== Buttons ================== */
+.btn-dark {
+    background-color: #212529;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-dark:hover {
+    background-color: #343a40;
+}
+
+/* ================== Forms ================== */
+form .form-label {
+    font-weight: 500;
+}
+
+form .form-control {
+    border-radius: 8px;
+}
+
+/* ================== Contact Page ================== */
+.contact-info p {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.contact-info i {
+    margin-left: 10px;
+}
+
+/* ================== Social Icons ================== */
+.social-icons a {
+    font-size: 1.8rem;
+    transition: transform 0.3s;
+}
+
+.social-icons a:hover {
+    transform: scale(1.2);
+}
+
+/* ================== Footer ================== */
+footer {
+    background-color: #212529;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 50px;
+}
+
+/* ================== Responsive Adjustments ================== */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .social-icons a {
+        font-size: 1.5rem;
+    }
+}

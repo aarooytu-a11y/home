@@ -1,0 +1,44 @@
+/* ============================
+   صفحة المنتجات (products.html)
+   ============================ */
+
+.product-card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.product-card img {
+  height: 260px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.product-card img:hover {
+  transform: scale(1.05);
+}
+
+.product-card .card-title {
+  font-size: 1.2rem;
+  color: #333;
+  font-weight: bold;
+}
+
+.product-card .price {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #28a745;
+  margin-bottom: 10px;
+}
+
+.product-card .btn {
+  font-weight: bold;
+  padding: 8px 18px;
+  border-radius: 8px;
+}
